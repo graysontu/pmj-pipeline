@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Leasing Manager at Yugo
+
+Scheduled Mon Nov 30, 2026 at 10:38 AM EST · Las Vegas, NV · $22–$23/hr · [job page](https://propertymanagementjobs.us/jobs/leasing-manager-ca05a00b)  
+Buffer: Scheduled on property-management-jobs-us · colours: cream · opening line: claude  
+Why this job: 1 of 361 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 351, not live on the site 7, no city and state 1, no salary 1.
+
+<img src="images/2026-11-30-workable_6296224.png" width="420" alt="Leasing Manager card">
+
+```text
+A student housing Leasing Manager role at Echo 1055, leading the leasing team through full-cycle work from tours and applications to renewals and move-outs. Experience with Entrata and lease-up seasons translates well here.
+
+📍 Las Vegas, NV
+💰 $22–$23/hr
+🏢 Yugo
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/leasing-manager-ca05a00b?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #LeasingJobs #NowHiring #LasVegasJobs
+```
+
+---
+
 ### Regional Manager at Asset Living
 
 Scheduled Fri Nov 27, 2026 at 10:00 AM EST · Los Angeles, CA · $120K–$130K/yr · [job page](https://propertymanagementjobs.us/jobs/regional-manager-2ebbf27e)  

@@ -1062,5 +1062,38 @@
     "buffer_post_id": "6b098ac9bb117e5ba74db793",
     "buffer": "Scheduled on property-management-jobs-us",
     "recorded_at": "2026-11-27T13:51:04.545492+00:00"
+  },
+  {
+    "source_id": "workable_6296224",
+    "mode": "live",
+    "created_at": "2026-11-30T15:22:26.466331+00:00",
+    "slot": "2026-11-30",
+    "moved_to_next_day": false,
+    "due_at": "2026-11-30T15:38:00+00:00",
+    "title": "Leasing Manager",
+    "company": "Yugo",
+    "category": "Leasing Consultant Jobs",
+    "location": "Las Vegas, NV",
+    "state": "NV",
+    "pay": "$22–$23/hr",
+    "site_url": "https://propertymanagementjobs.us/jobs/leasing-manager-ca05a00b",
+    "image": "images/2026-11-30-workable_6296224.png",
+    "theme": "cream",
+    "label": "NOW HIRING",
+    "opening_line": "claude",
+    "text": "A student housing Leasing Manager role at Echo 1055, leading the leasing team through full-cycle work from tours and applications to renewals and move-outs. Experience with Entrata and lease-up seasons translates well here.\n\n📍 Las Vegas, NV\n💰 $22–$23/hr\n🏢 Yugo\n\nSee the full job and apply 👉 https://propertymanagementjobs.us/jobs/leasing-manager-ca05a00b?utm_source=linkedin&utm_medium=social&utm_campaign=job_post\n\n#PropertyManagement #LeasingJobs #NowHiring #LasVegasJobs",
+    "selection": {
+      "considered": 361,
+      "qualified": 1,
+      "skipped": {
+        "posted more than 4 days ago on the site": 351,
+        "not live on the site": 7,
+        "no city and state": 1,
+        "no salary": 1
+      }
+    },
+    "buffer_post_id": "6b0d94bbe2c26961e197888a",
+    "buffer": "Scheduled on property-management-jobs-us",
+    "recorded_at": "2026-11-30T15:22:34.988198+00:00"
   }
 ]
