@@ -8,7 +8,7 @@ name in this field, and treating those as cities put garbage into <city>.
 
 import pytest
 
-from pipeline.geo import parse_location, resolve_location
+from pipeline.geo import location_from_title, parse_location, resolve_location
 
 
 # --- formats that must keep working -----------------------------------------
@@ -217,3 +217,22 @@ def test_a_place_with_a_note_still_reads_the_place_not_the_note():
     that is itself a place keeps its own city, not the metro in the note."""
     assert parse_location("Concord, NC (Charlotte area)") == ("Concord", "NC")
     assert parse_location("Mount Juliet, TN (Nashville, TN)") == ("Mount Juliet", "TN")
+
+
+# --- a place written into the job title --------------------------------------
+
+@pytest.mark.parametrize("title,expected", [
+    ("Maintenance Technician - Dallas, TX", ("Dallas", "TX")),
+    ("Sr. Regional Real Estate Manager - Phoenix, AZ", ("Phoenix", "AZ")),
+    ("Leasing Consultant (Tempe, AZ)", ("Tempe", "AZ")),
+    ("Grounds Specialist - Botanic Miramar Beach ~ Destin, FL", ("Destin", "FL")),
+    ("Maintenance Field Tech - Columbia, South Carolina", ("Columbia", "SC")),
+    # No place in the title: nothing is invented.
+    ("Maintenance Technician - Delaware Pines - Part-time", ("", "")),
+    ("Community Manager (Celestina Garden Apartments)", ("", "")),
+    ("Leasing Consultant", ("", "")),
+    ("Manager, Resident Services (Sunny Meadows)", ("", "")),
+    ("", ("", "")),
+])
+def test_location_from_title(title, expected):
+    assert location_from_title(title) == expected

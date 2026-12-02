@@ -6,7 +6,7 @@ from pathlib import Path
 from lxml import etree
 
 from pipeline.config import SITE_BASE_URL
-from pipeline.geo import parse_location
+from pipeline.geo import location_from_title, parse_location
 
 logger = logging.getLogger(__name__)
 
@@ -84,6 +84,10 @@ def build_feed_tree(active_jobs: list[dict]) -> etree._ElementTree:
         published_at = datetime.fromisoformat(job["published_at"]).astimezone(timezone.utc)
         expiry = published_at + timedelta(days=60)
         city, state = parse_location(job.get("location", ""))
+        if not state:
+            # The location field was a property or office name. Use a place the
+            # employer put in the job title itself, if there is one.
+            city, state = location_from_title(job.get("title", ""))
 
         try:
             date_posted_dt = datetime.fromisoformat(job["date_posted"]).astimezone(timezone.utc)

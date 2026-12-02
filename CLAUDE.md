@@ -314,10 +314,27 @@ logo came from the inline SVG on rentals.tbigos.com.
 
 ---
 
+## Rewrite prompt: facts must survive (2026-12-02)
+
+A review of 265 live jobs found the rewrite dropped 59% of experience requirements and 24% of benefits, never saw anything past 6,000 characters of the posting (63 of 265 were cut off, often before the pay line), and put the word "actually" in a heading on 220 of 363 jobs. Changed in `pipeline/ai_rewriter.py`:
+
+- **`FACTS THAT MUST SURVIVE THE REWRITE` block in the system prompt.** Pay, schedule, experience, certifications and software, property name and size, benefits and physical requirements must appear with the same numbers. Every rewrite ends with fixed `Requirements` and (where the posting gives them) `Pay and benefits` lists; those two headings do not count toward a structure's heading limit. Do not remove this block to "restore variety": the lists are the point.
+- **Input limit 6,000 -> 12,000 characters, `MAX_TOKENS` 2500 -> 3500, length guide 450-900 words.** About a third more cost per rewrite.
+- **No "actually" in headings**, and the `what_you_do` structure no longer suggests the stock heading that caused it.
+- **At most one value-add, three sentences, neutral.** It must never read as the employer's own judgement.
+- **Single pay figures are kept** ("starting at $18/hour" -> min = max = 18), in the prompt and in `_extract_salary_one`. Sign-on bonuses are not pay rates.
+- **Location fallback from the job title** (`geo.location_from_title`, used in `output_xml.py` only when the location field has no US state). It reads a place the employer wrote in the title; the description is still never mined.
+
+Only jobs rewritten after this change get the new style: rewrites are cached per `source_id` and existing jobs are not redone. Salary is still extracted from `description_text`, never from the rewrite.
+
+Checked before merging on four real postings (scratch copy, nothing written to the repo): pay that sat beyond the old 6,000-character cut-off was kept, a single "$20.00" rate was extracted as 20/20 hourly where state had null, and no heading contained "actually". To spot-check a run, open `output/quality_samples.html`.
+
+---
+
 ## Salary Extraction
 
 **Always use `description_text`, never `rewritten_description`**
-The rewrite intentionally strips salary details. The original description must be used. Salary can appear 8,000+ characters into a long description — the extractor sends up to 12,000 chars.
+The rewrite is a paraphrase and, for jobs rewritten before 2026-12-02, often dropped pay. The original description must be used. Salary can appear 8,000+ characters into a long description — the extractor sends up to 12,000 chars.
 
 **Never estimate salary — return null if not explicitly stated**
 Earlier versions had a STEP 2 that estimated salary ranges by category. This produced hallucinated values like `$24,000–$38,400/hr` for jobs with no salary info. The current prompt returns null when no explicit salary is found. Do not re-add estimation.

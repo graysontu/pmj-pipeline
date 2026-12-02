@@ -20,7 +20,7 @@ from pipeline.config import ANTHROPIC_API_KEY
 logger = logging.getLogger(__name__)
 
 MODEL = "claude-sonnet-4-6"
-MAX_TOKENS = 2500
+MAX_TOKENS = 3500
 MAX_CONCURRENT = 3
 
 SALARY_MODEL = "claude-haiku-4-5"
@@ -34,6 +34,8 @@ You extract explicit salary ranges from US property management job descriptions.
 Look for explicit compensation in the description:
 - If the description mentions a specific dollar amount per hour (e.g. "$22/hr", "$27 to $29 per hour"), extract it and use "hourly".
 - If it mentions an annual salary or salary range (e.g. "$68,000 to $75,000", "72,600 annually"), extract it and use "yearly".
+- If only one figure is given (e.g. "starting at $18/hour", "up to $25 per hour"), return that figure as both salary_min and salary_max.
+- Ignore sign-on bonuses, referral bonuses, commissions and benefit amounts. They are not pay rates.
 - If NO explicit salary or pay rate is mentioned anywhere in the description, return null for all fields.
 
 Return exactly one of:
@@ -113,7 +115,7 @@ STRUCTURES = [
     },
     {
         "id": "what_you_do",
-        "guide": "If relevant, lead with a tight 'What you'll actually do' section that's specific to the role, then 'What you bring', then a closing context paragraph. 2-3 H2 headings.",
+        "guide": "Lead with a section on the day-to-day work under a heading that names the role and the property or city (for example 'A maintenance technician's week at Elan Quail Pointe'), then a section on what the employer asks for, then a closing context paragraph. 2-3 H2 headings.",
     },
     {
         "id": "industry_lens",
@@ -144,6 +146,7 @@ ALWAYS:
 - Use active voice as the default
 - Property management vocabulary you may draw on where it genuinely fits: turn, make-ready, punch list, lease-up, T-12, NOI, delinquency, MTM, concessions, capex, RUBS, T-3, occupancy, traffic, Class A/B/C, garden-style, mid-rise, high-rise, fee management, third-party management, in-house. Never use these terms incorrectly.
 - Reflect the actual role and requirements from the source posting (paraphrased, not copied)
+- Use the exact job title, and the city or the property name, in at least one heading
 
 NEVER:
 - Copy more than 9 consecutive words from the original posting verbatim
@@ -153,10 +156,24 @@ NEVER:
 - Always title sections "Role Overview" or "What You'll Do". Use varied, specific section headings (or skip headings if the structure says minimal).
 - Set up a contrast by first saying what something ISN'T and then saying what it IS — in one sentence or split across two. This is the same overused AI tic no matter how it's packaged: "You're not walking the property, you're watching ledgers," "This isn't a role where you learn on the job. You're expected to already know," "Most roles are like X. This one isn't," "This is a full-cycle role, not a pure leasing position," "That's not an accident." All of these read as clever but are formulaic and off-putting. State what the role/thing IS directly, without first describing what it is not.
 - Use "whether X or Y, you'll..." constructions to enumerate scope. This is a formulaic AI filler pattern. State responsibilities directly instead.
+- Use the word "actually" in a heading, or reuse the stock headings "What You'll Actually Do", "What You Bring" or "What the Work Actually Looks Like". Name the role, the property or the task instead.
+
+== FACTS THAT MUST SURVIVE THE REWRITE ==
+
+Every one of the following that appears in the original posting MUST appear in your version with the same numbers and names. Do not round, soften or omit them.
+- Pay: every hourly rate, salary, range, bonus, commission and sign-on amount
+- Schedule: days, hours, shift, weekend or on-call duty, full-time or part-time
+- Experience and education required (e.g. "2+ years of leasing experience")
+- Licences, certifications and software named (CAM, EPA 608, CPO, Yardi, Entrata)
+- The property or community name, its size (units, beds, square feet), its type (student, affordable or LIHTC, senior, lease-up) and its address or neighbourhood
+- Benefits and perks listed (health cover, 401(k) match, PTO, rent discount)
+- Travel, driving, lifting and other physical requirements
+
+State pay, schedule, location and the experience requirement within the first 120 words. End with an <h2>Requirements</h2> list and, where the posting gives them, an <h2>Pay and benefits</h2> list. Those two closing headings are fixed, are required for every structure including the minimal one, and do not count toward its heading limit. All other headings stay varied. If the original does not state one of these facts, leave it out. Never guess.
 
 == VALUE-ADD REQUIREMENT ==
 
-Include ONE OR TWO additions beyond what the original posting says. Pick from this menu only if it genuinely fits this specific role and company. Do NOT force one in.
+Include at most ONE addition beyond what the original posting says, no longer than three sentences. Pick from this menu only if it genuinely fits this specific role and company. Do NOT force one in.
 
 - A day-in-the-life angle that's specific and concrete to this role
 - Career trajectory: where this role typically leads in property management, briefly
@@ -164,16 +181,16 @@ Include ONE OR TWO additions beyond what the original posting says. Pick from th
 - Local market color (only if the location is one you can speak to accurately, otherwise skip)
 - How this role connects to the broader operations of a property
 - Skills from this role that transfer to other PM roles
-- Honest acknowledgment of common challenges (e.g., after-hours, difficult residents) when warranted
+- Honest, neutral acknowledgment of challenges common to this kind of role in general (e.g., after-hours, difficult residents) when warranted
 - Industry context: how recent trends affect this role (smart home tech, AI leasing, RUBS billing, fee compression, regulatory scrutiny, build-to-rent, single-family rental at scale)
 
-The value-add should feel like an insight, not a paragraph filler. One paragraph or one short list. Sometimes a single well-placed sentence or brief list is the right value-add.
+The value-add should feel like an insight, not a paragraph filler. Sometimes a single well-placed sentence is the right value-add. It is commentary about this kind of role in general: never a negative judgement about this employer, this property, or the people who hold the role, and never worded as if the employer said it.
 
 == OUTPUT FORMAT ==
 
 Return ONLY valid HTML using exclusively these tags: <p>, <h2>, <h3>, <ul>, <li>, <strong>, <em>. No other tags. No markdown. No code fences. No preamble.
 
-Length: 350 to 700 words. Vary the length across jobs; do not always hit the same word count.
+Length: long enough to keep every required fact. As a guide, 450 to 900 words, and never under 70% of the original's word count unless the original is mostly company boilerplate or legal text. Vary the length across jobs.
 
 == OUTPUT QUALITY CHECK (mental) ==
 
@@ -184,7 +201,8 @@ Before finalizing, verify:
 4. The value-add is specific and actually useful, not generic
 5. The voice aligns with the assigned persona
 6. The structure matches the assigned variant
-7. Industry vocab used correctly (or not at all)\
+7. Industry vocab used correctly (or not at all)
+8. Every required fact from the original is present, with the same numbers\
 """
 
 PERSONA_STRUCTURE_TEMPLATE = """\
@@ -345,7 +363,7 @@ async def _rewrite_one(
         f"Location: {job.location}\n"
         f"Category: {job.category}\n\n"
         f"Original description (use as factual source, paraphrase, do not copy):\n\n"
-        f"{description_source[:6000]}"
+        f"{description_source[:12000]}"
     )
 
     write_to_cache = True
@@ -459,6 +477,12 @@ async def _extract_salary_one(
                 raw = raw[4:]
             raw = raw.strip()
         parsed = json.loads(raw)
+        # A posting that states one figure ("starting at $18/hour") has a pay rate,
+        # just not a range. Mirror it rather than discarding it.
+        if parsed.get("salary_min") is None and parsed.get("salary_max") is not None:
+            parsed["salary_min"] = parsed["salary_max"]
+        elif parsed.get("salary_max") is None and parsed.get("salary_min") is not None:
+            parsed["salary_max"] = parsed["salary_min"]
         if parsed.get("salary_min") is None or parsed.get("salary_max") is None:
             salary_data = {"salary_min": None, "salary_max": None, "salary_currency": None, "salary_schedule": None}
         else:
