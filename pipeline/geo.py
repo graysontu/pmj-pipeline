@@ -440,3 +440,29 @@ def parse_location(location: str) -> tuple[str, str]:
     """
     result = resolve_location(location)
     return result.city, result.state
+
+
+_TITLE_SEPARATOR = re.compile(r"\s+[-\u2013\u2014|~@]\s+")
+
+
+def location_from_title(title: str) -> tuple[str, str]:
+    """City and state from a job title that ends with them, or ('', '').
+
+    "Maintenance Technician - Dallas, TX" and "Leasing Consultant (Tempe, AZ)" both
+    state where the job is. This is used only when the location field itself could
+    not be resolved (a property name, a corporate office). It reads a place the
+    employer wrote for this posting; it does not infer one. The description is
+    still never mined - see resolve_location for why.
+    """
+    if not title or "," not in title:
+        return "", ""
+    text = title.strip()
+    paren = re.search(r"\(([^()]*,[^()]*)\)\s*$", text)
+    tail = paren.group(1) if paren else _TITLE_SEPARATOR.split(text)[-1]
+    if tail == text or "," not in tail:
+        return "", ""
+    city, state = _parse_segment(tail.strip())
+    if not city or not state:
+        return "", ""
+    city = _normalize_city(city, state)
+    return (city, state) if city else ("", "")
