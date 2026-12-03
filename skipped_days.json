@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-12-02",
+    "mode": "live",
+    "noted_at": "2026-12-03T03:46:37.017510+00:00",
+    "details": {
+      "considered": 361,
+      "qualified": 0,
+      "skipped": {
+        "posted more than 4 days ago on the site": 333,
+        "maintenance role": 14,
+        "no salary": 6,
+        "no city and state": 3,
+        "company posted recently": 2,
+        "pay at or below the LinkedIn floor": 2,
+        "not live on the site": 1
+      }
+    }
+  }
+]
