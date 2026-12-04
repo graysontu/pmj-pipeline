@@ -16,5 +16,23 @@
         "not live on the site": 1
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "mode": "live",
+    "noted_at": "2026-12-04T13:52:29.131362+00:00",
+    "details": {
+      "considered": 357,
+      "qualified": 0,
+      "skipped": {
+        "posted more than 4 days ago on the site": 314,
+        "not live on the site": 17,
+        "maintenance role": 14,
+        "no salary": 5,
+        "no city and state": 3,
+        "company posted recently": 2,
+        "pay at or below the LinkedIn floor": 2
+      }
+    }
   }
 ]
