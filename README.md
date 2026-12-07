@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Overnight Resident Relations Supervisor at Action Property Management
+
+Scheduled Mon Dec 7, 2026 at 10:29 AM EST · San Francisco, CA · $25–$26/hr · [job page](https://propertymanagementjobs.us/jobs/overnight-resident-relations-supervisor-mira-bb9d2d84)  
+Buffer: Scheduled on property-management-jobs-us · colours: teal · opening line: claude  
+Why this job: 4 of 343 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 309, maintenance role 14, not live on the site 7, company posted recently 3, pay at or below the LinkedIn floor 3, implausible salary 1, no salary 1, city looks wrong 1.
+
+<img src="images/2026-12-07-lever_4d9b7676-546e-4160-a28e-b8cb6f32af31.png" width="420" alt="Overnight Resident Relations Supervisor card">
+
+```text
+This overnight role at MIRA, a luxury high-rise HOA, runs 10:00 PM to 6:30 AM, directing front desk staff, handling access requests and packages, and making the call when something comes up at 3:00 AM.
+
+📍 San Francisco, CA
+💰 $25–$26/hr
+🏢 Action Property Management
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/overnight-resident-relations-supervisor-mira-bb9d2d84?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #CommunityManager #NowHiring #SanFranciscoJobs
+```
+
+---
+
 ### Leasing Manager at Yugo
 
 Scheduled Mon Nov 30, 2026 at 10:38 AM EST · Las Vegas, NV · $22–$23/hr · [job page](https://propertymanagementjobs.us/jobs/leasing-manager-ca05a00b)  
