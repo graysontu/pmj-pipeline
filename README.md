@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Assistant Property Manager at Van Metre
+
+Scheduled Wed Dec 9, 2026 at 1:09 PM EST · Ashburn, VA · $24–$26/hr · [job page](https://propertymanagementjobs.us/jobs/assistant-property-manager-broadlands-251f6bbf)  
+Buffer: Scheduled on property-management-jobs-us · colours: plum · opening line: claude  
+Why this job: 2 of 341 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 312, maintenance role 14, no salary 8, not live on the site 3, pay at or below the LinkedIn floor 1, company posted recently 1.
+
+<img src="images/2026-12-09-greenhouse_8442739.png" width="420" alt="Assistant Property Manager card">
+
+```text
+Broadlands Apartments is hiring an Assistant Property Manager to split time between leasing and operations, from touring units and executing leases to rent collections, ledgers and make-ready inspections. Two years of experience and weekend availability required.
+
+📍 Ashburn, VA
+💰 $24–$26/hr
+🏢 Van Metre
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/assistant-property-manager-broadlands-251f6bbf?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #AssistantPropertyManager #NowHiring #AshburnJobs
+```
+
+---
+
 ### Overnight Resident Relations Supervisor at Action Property Management
 
 Scheduled Mon Dec 7, 2026 at 10:29 AM EST · San Francisco, CA · $25–$26/hr · [job page](https://propertymanagementjobs.us/jobs/overnight-resident-relations-supervisor-mira-bb9d2d84)  
