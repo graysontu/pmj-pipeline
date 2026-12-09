@@ -1,0 +1,32 @@
+{
+  "source_id": "greenhouse_8442739",
+  "mode": "live",
+  "created_at": "2026-12-09T17:53:53.684589+00:00",
+  "slot": "2026-12-09",
+  "moved_to_next_day": false,
+  "due_at": "2026-12-09T18:09:00+00:00",
+  "title": "Assistant Property Manager",
+  "company": "Van Metre",
+  "category": "Assistant Property Manager Jobs",
+  "location": "Ashburn, VA",
+  "state": "VA",
+  "pay": "$24–$26/hr",
+  "site_url": "https://propertymanagementjobs.us/jobs/assistant-property-manager-broadlands-251f6bbf",
+  "image": "images/2026-12-09-greenhouse_8442739.png",
+  "theme": "plum",
+  "label": "NOW HIRING",
+  "opening_line": "claude",
+  "text": "Broadlands Apartments is hiring an Assistant Property Manager to split time between leasing and operations, from touring units and executing leases to rent collections, ledgers and make-ready inspections. Two years of experience and weekend availability required.\n\n📍 Ashburn, VA\n💰 $24–$26/hr\n🏢 Van Metre\n\nSee the full job and apply 👉 https://propertymanagementjobs.us/jobs/assistant-property-manager-broadlands-251f6bbf?utm_source=linkedin&utm_medium=social&utm_campaign=job_post\n\n#PropertyManagement #AssistantPropertyManager #NowHiring #AshburnJobs",
+  "selection": {
+    "considered": 341,
+    "qualified": 2,
+    "skipped": {
+      "posted more than 4 days ago on the site": 312,
+      "maintenance role": 14,
+      "no salary": 8,
+      "not live on the site": 3,
+      "pay at or below the LinkedIn floor": 1,
+      "company posted recently": 1
+    }
+  }
+}
