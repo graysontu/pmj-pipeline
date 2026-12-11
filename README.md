@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Property Manager at BAM Companies
+
+Scheduled Fri Dec 11, 2026 at 4:04 PM EST · Bloomington, IN · $65K–$75K/yr · [job page](https://propertymanagementjobs.us/jobs/property-manager-hayden-flats-71cc9fff)  
+Buffer: Scheduled on property-management-jobs-us · colours: slate · opening line: claude  
+Why this job: 5 of 339 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 294, maintenance role 13, no salary 10, not live on the site 7, company posted recently 4, no city and state 3, pay at or below the LinkedIn floor 3.
+
+<img src="images/2026-12-11-greenhouse_4541207009.png" width="420" alt="Property Manager card">
+
+```text
+Hayden Flats needs an on-site Property Manager to run leasing, maintenance coordination and the budget, while leading and developing the on-site team. A good fit if you have 5+ years in residential management and know occupancy strategy in a university market.
+
+📍 Bloomington, IN
+💰 $65K–$75K/yr
+🏢 BAM Companies
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/property-manager-hayden-flats-71cc9fff?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #PropertyManager #NowHiring #BloomingtonJobs
+```
+
+---
+
 ### Assistant Property Manager at Van Metre
 
 Scheduled Wed Dec 9, 2026 at 1:09 PM EST · Ashburn, VA · $24–$26/hr · [job page](https://propertymanagementjobs.us/jobs/assistant-property-manager-broadlands-251f6bbf)  

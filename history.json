@@ -1167,5 +1167,41 @@
     "buffer_post_id": "6b1995bca80c7d6df6670fe4",
     "buffer": "Scheduled on property-management-jobs-us",
     "recorded_at": "2026-12-09T17:54:02.986991+00:00"
+  },
+  {
+    "source_id": "greenhouse_4541207009",
+    "mode": "live",
+    "created_at": "2026-12-11T20:48:41.088662+00:00",
+    "slot": "2026-12-11",
+    "moved_to_next_day": false,
+    "due_at": "2026-12-11T21:04:00+00:00",
+    "title": "Property Manager",
+    "company": "BAM Companies",
+    "category": "Property Manager Jobs",
+    "location": "Bloomington, IN",
+    "state": "IN",
+    "pay": "$65K–$75K/yr",
+    "site_url": "https://propertymanagementjobs.us/jobs/property-manager-hayden-flats-71cc9fff",
+    "image": "images/2026-12-11-greenhouse_4541207009.png",
+    "theme": "slate",
+    "label": "NEW JOB",
+    "opening_line": "claude",
+    "text": "Hayden Flats needs an on-site Property Manager to run leasing, maintenance coordination and the budget, while leading and developing the on-site team. A good fit if you have 5+ years in residential management and know occupancy strategy in a university market.\n\n📍 Bloomington, IN\n💰 $65K–$75K/yr\n🏢 BAM Companies\n\nSee the full job and apply 👉 https://propertymanagementjobs.us/jobs/property-manager-hayden-flats-71cc9fff?utm_source=linkedin&utm_medium=social&utm_campaign=job_post\n\n#PropertyManagement #PropertyManager #NowHiring #BloomingtonJobs",
+    "selection": {
+      "considered": 339,
+      "qualified": 5,
+      "skipped": {
+        "posted more than 4 days ago on the site": 294,
+        "maintenance role": 13,
+        "no salary": 10,
+        "not live on the site": 7,
+        "company posted recently": 4,
+        "no city and state": 3,
+        "pay at or below the LinkedIn floor": 3
+      }
+    },
+    "buffer_post_id": "6b1c61b2f0acc85bade2544e",
+    "buffer": "Scheduled on property-management-jobs-us",
+    "recorded_at": "2026-12-11T20:48:50.011007+00:00"
   }
 ]
