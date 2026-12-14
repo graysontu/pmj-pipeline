@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Sr. Director of Third-Party Operations at AIR Communities
+
+Scheduled Mon Dec 14, 2026 at 4:03 PM EST · San Diego, CA · $165K–$185K/yr · [job page](https://propertymanagementjobs.us/jobs/sr-director-of-third-party-operations-4cc0082e)  
+Buffer: Scheduled on property-management-jobs-us · colours: coral · opening line: claude  
+Why this job: 5 of 339 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 310, maintenance role 8, no salary 6, not live on the site 5, no city and state 2, pay at or below the LinkedIn floor 2, company posted recently 1.
+
+<img src="images/2026-12-14-smartrecruiters_744000166752699.png" width="420" alt="Sr. Director of Third-Party Operations card">
+
+```text
+A senior field role overseeing communities run by third-party operators, with onsite inspections, Spotlight performance calls and improvement plans ahead of 2027 transitions. Travel runs about 75%, including overnight trips.
+
+📍 San Diego, CA
+💰 $165K–$185K/yr
+🏢 AIR Communities
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/sr-director-of-third-party-operations-4cc0082e?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #RegionalManager #NowHiring #SanDiegoJobs
+```
+
+---
+
 ### Property Manager at BAM Companies
 
 Scheduled Fri Dec 11, 2026 at 4:04 PM EST · Bloomington, IN · $65K–$75K/yr · [job page](https://propertymanagementjobs.us/jobs/property-manager-hayden-flats-71cc9fff)  
