@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Property Manager at Village Green
+
+Scheduled Wed Dec 16, 2026 at 10:38 AM EST · Menomonee Falls, WI · $80K/yr · [job page](https://propertymanagementjobs.us/jobs/property-manager-pay-80k-bonus-commission-2d90c119)  
+Buffer: Scheduled on property-management-jobs-us · colours: cream · opening line: claude  
+Why this job: 1 of 346 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 310, not live on the site 22, maintenance role 6, no salary 3, pay at or below the LinkedIn floor 2, no city and state 1, company posted recently 1.
+
+<img src="images/2026-12-16-smartrecruiters_744000167040337.png" width="420" alt="Property Manager card">
+
+```text
+A full-scope property manager role at The Junction, covering budget variance reporting, NOI tracking, leasing and maintenance oversight while supervising office and maintenance staff. Suits someone with two or more years in multi-family and Yardi experience.
+
+📍 Menomonee Falls, WI
+💰 $80K/yr
+🏢 Village Green
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/property-manager-pay-80k-bonus-commission-2d90c119?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #PropertyManager #NowHiring #MenomoneeFallsJobs
+```
+
+---
+
 ### Sr. Director of Third-Party Operations at AIR Communities
 
 Scheduled Mon Dec 14, 2026 at 4:03 PM EST · San Diego, CA · $165K–$185K/yr · [job page](https://propertymanagementjobs.us/jobs/sr-director-of-third-party-operations-4cc0082e)  
