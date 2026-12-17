@@ -12,9 +12,43 @@ on:
 
 permissions:
   contents: write
+  actions: read  # the gate job asks whether an on-time run already did today's work
+
+# One run at a time. Two runs at once would both start from the same state and the
+# second one's push would fail, silently (the failure email step runs before the commit).
+concurrency:
+  group: run-pipeline
+  cancel-in-progress: false
 
 jobs:
+  # GitHub starts the schedule above hours late, so the site starts this workflow on
+  # time through workflow_dispatch and the schedule is only a backstop. A late
+  # scheduled run steps aside when an on-time run already succeeded in the last 23
+  # hours (.github/scripts/schedule-gate.sh). Runs started by workflow_dispatch never
+  # go through the gate. See CLAUDE.md, "GitHub Actions / Automation".
+  gate:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    # If the gate itself breaks, the run below still goes ahead and the workflow is
+    # not marked failed (a failed workflow would stop Deploy Pages publishing the feed).
+    continue-on-error: true
+    outputs:
+      skip: ${{ steps.decide.outputs.skip }}
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4.2.2
+
+      - name: Has an on-time run already done today's work?
+        id: decide
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: bash .github/scripts/schedule-gate.sh
+
   run:
+    needs: gate
+    # !cancelled() lets this job run when the gate was skipped (workflow_dispatch) or broke.
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
 
     steps:
