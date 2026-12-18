@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Associate Asset Manager at MidPen Housing
+
+Scheduled Fri Dec 18, 2026 at 10:00 AM EST · Foster City, CA · $80K–$90K/yr · [job page](https://propertymanagementjobs.us/jobs/associate-asset-manager-foster-city-34467fae)  
+Buffer: Scheduled on property-management-jobs-us · colours: teal · opening line: claude  
+Why this job: 9 of 343 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 284, not live on the site 19, maintenance role 12, no salary 10, pay at or below the LinkedIn floor 4, no city and state 2, company posted recently 1, already posted 1, city looks wrong 1.
+
+<img src="images/2026-12-18-greenhouse_4552334009.png" width="420" alt="Associate Asset Manager card">
+
+```text
+If you have a couple of years in LIHTC development or asset management, this hybrid role covers refinancings, loan modifications, LP buyouts and rehab budgets across a portfolio of more than 142 affordable properties.
+
+📍 Foster City, CA
+💰 $80K–$90K/yr
+🏢 MidPen Housing
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/associate-asset-manager-foster-city-34467fae?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #AssetManagement #NowHiring #FosterCityJobs
+```
+
+---
+
 ### Property Manager at Village Green
 
 Scheduled Wed Dec 16, 2026 at 10:38 AM EST · Menomonee Falls, WI · $80K/yr · [job page](https://propertymanagementjobs.us/jobs/property-manager-pay-80k-bonus-commission-2d90c119)  
