@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Community Association Manager at Rise Association Management Group
+
+Scheduled Mon Dec 21, 2026 at 10:00 AM EST · Dallas, TX · $70K–$75K/yr · [job page](https://propertymanagementjobs.us/jobs/community-association-manager-7d72d823)  
+Buffer: Scheduled on property-management-jobs-us · colours: plum · opening line: claude  
+Why this job: 9 of 352 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 316, maintenance role 10, company posted recently 8, no salary 5, not live on the site 2, pay at or below the LinkedIn floor 2.
+
+<img src="images/2026-12-21-greenhouse_5331557007.png" width="420" alt="Community Association Manager card">
+
+```text
+Managing a portfolio of single-family and condo HOAs, from Board packets and monthly financials to vendor bids and homeowner calls. A good fit if you have at least two years in association management and are comfortable advising Boards.
+
+📍 Dallas, TX
+💰 $70K–$75K/yr
+🏢 Rise Association Management Group
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/community-association-manager-7d72d823?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #HOAManagement #NowHiring #DallasJobs
+```
+
+---
+
 ### Associate Asset Manager at MidPen Housing
 
 Scheduled Fri Dec 18, 2026 at 10:00 AM EST · Foster City, CA · $80K–$90K/yr · [job page](https://propertymanagementjobs.us/jobs/associate-asset-manager-foster-city-34467fae)  
