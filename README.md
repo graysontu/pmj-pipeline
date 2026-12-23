@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Assistant Community Manager at Redstone Residential
+
+Scheduled Wed Dec 23, 2026 at 10:00 AM EST · Sandy, UT · $22–$24/hr · [job page](https://propertymanagementjobs.us/jobs/assistant-community-manager-56f699ff)  
+Buffer: Scheduled on property-management-jobs-us · colours: slate · opening line: claude  
+Why this job: 5 of 364 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 337, maintenance role 10, no salary 4, not live on the site 3, company posted recently 2, city looks wrong 1, pay at or below the LinkedIn floor 1, no city and state 1.
+
+<img src="images/2026-12-23-greenhouse_4562446009.png" width="420" alt="Assistant Community Manager card">
+
+```text
+A full-time Assistant Community Manager role covering leasing tours, resident ledgers, delinquency follow-up and daily vacancy reporting. A good fit if you've already worked as an assistant manager and know the full rent cycle.
+
+📍 Sandy, UT
+💰 $22–$24/hr
+🏢 Redstone Residential
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/assistant-community-manager-56f699ff?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #AssistantPropertyManager #NowHiring #SandyJobs
+```
+
+---
+
 ### Community Association Manager at Rise Association Management Group
 
 Scheduled Mon Dec 21, 2026 at 10:00 AM EST · Dallas, TX · $70K–$75K/yr · [job page](https://propertymanagementjobs.us/jobs/community-association-manager-7d72d823)  
