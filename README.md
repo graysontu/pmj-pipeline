@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### LIHTC Community Manager at Cirrus Asset Management
+
+Scheduled Fri Dec 25, 2026 at 10:00 AM EST · Yakima, WA · $36/hr · [job page](https://propertymanagementjobs.us/jobs/lihtc-community-manager-40029-36dde803)  
+Buffer: Scheduled on property-management-jobs-us · colours: coral · opening line: claude  
+Why this job: 8 of 362 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 315, maintenance role 16, no salary 7, company posted recently 6, pay at or below the LinkedIn floor 3, no city and state 3, not live on the site 2, city looks wrong 1, already posted 1.
+
+<img src="images/2026-12-25-smartrecruiters_744000168619049.png" width="420" alt="LIHTC Community Manager card">
+
+```text
+A 257-unit garden-style LIHTC community needs a manager who can keep files audit-ready and income certifications correct while handling occupancy, rent collection and maintenance coordination. Monday through Friday, 8am to 5pm.
+
+📍 Yakima, WA
+💰 $36/hr
+🏢 Cirrus Asset Management
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/lihtc-community-manager-40029-36dde803?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #CommunityManager #NowHiring #YakimaJobs
+```
+
+---
+
 ### Assistant Community Manager at Redstone Residential
 
 Scheduled Wed Dec 23, 2026 at 10:00 AM EST · Sandy, UT · $22–$24/hr · [job page](https://propertymanagementjobs.us/jobs/assistant-community-manager-56f699ff)  
