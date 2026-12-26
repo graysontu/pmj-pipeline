@@ -2,7 +2,7 @@
 <source>
   <publisher>PropertyManagementJobs.us</publisher>
   <publisherurl>https://propertymanagementjobs.us</publisherurl>
-  <lastBuildDate>2026-12-25</lastBuildDate>
+  <lastBuildDate>2026-12-26</lastBuildDate>
   <job>
     <referencenumber><![CDATA[greenhouse_5519360008]]></referencenumber>
     <title><![CDATA[Senior Leasing Consultant]]></title>
@@ -6944,45 +6944,6 @@
     <salary_max>20</salary_max>
     <salary_currency>USD</salary_currency>
     <salary_schedule>hourly</salary_schedule>
-  </job>
-  <job>
-    <referencenumber><![CDATA[greenhouse_4763079005]]></referencenumber>
-    <title><![CDATA[Leasing Agent (Atlanta, GA) - RE License Required]]></title>
-    <company><![CDATA[Evergreen Residential]]></company>
-    <city><![CDATA[Atlanta]]></city>
-    <state><![CDATA[GA]]></state>
-    <country>US</country>
-    <jobtype>fulltime</jobtype>
-    <category><![CDATA[Leasing Consultant Jobs]]></category>
-    <description><![CDATA[<p>Single-family rental leasing works differently from multifamily. There's no leasing office to anchor the day, no on-site manager down the hall. You're in the field, moving between scattered homes across a metro, and the job is equal parts condition oversight, prospect management, and field operations. This is the kind of role that rewards self-starters who can structure their own time, because nobody's watching the clock for you.</p>
-<p>Evergreen Residential, a Dallas-based SFR and build-to-rent platform founded in 2021, is hiring a <strong>Leasing Agent in Atlanta, GA</strong>. The position is Monday through Friday, 9:00 am to 6:00 pm, with occasional evening and weekend hours. A current Georgia Real Estate License is required to apply.</p>
-<h2>Daily Work in the Field</h2>
-<p>Your core responsibility is owning the marketability of each home from the end of construction or renovation through move-in. That means conducting inspections, completing sparkle cleans on-site, confirming marketing photos are in place, verifying access issues don't exist, and doing post-turn visits within 2 days of release from construction. Any maintenance concerns flagged by prospects during showings or found during your walks get tracked and escalated appropriately.</p>
-<p>On the leasing side, you'll manage your prospect pipeline daily: calls, texts, emails, and follow-ups before and after self-tours. You'll troubleshoot self-showing errors, facilitate in-person showings when needed, and handle portal onboarding and lease finalization within required timeframes. Homes that have sat in marketing longer than 14 days get posted to the MLS, and you'll maintain and update those listing statuses through the application process. Weekly check-ins with the Revenue Management team cover pricing, property condition concerns, and anything unusual surfacing from the homes you're actively showing.</p>
-<p>The role also carries field representative duties beyond leasing: eviction court appearances, eviction lockouts, and utility connections fall within your scope when needed. It's a broader field footprint than many leasing roles, and that's worth knowing going in.</p>
-<h2>Who Works Well in This Kind of Role</h2>
-<p>Two or more years of sales or marketing experience in property management is required. You need a current, valid Georgia Real Estate License and active Board of Realtor/MLS membership, along with the continuing education to keep both current. A valid driver's license is required, and you should expect to spend a meaningful portion of each day in transit between properties. Proficiency with Microsoft Office (Outlook, Excel, Word) and experience with prospect and resident management platforms are expected from day one.</p>
-<p>SFR leasing at scale rewards agents who are genuinely comfortable working independently across a large geographic footprint. The candidates who do well typically have strong pipeline discipline and don't need external structure to stay on top of follow-up cadences and dashboard accuracy.</p>
-<p>Some physical demands come with the territory: walking, bending, kneeling, and stretching during property visits. All work should be performed safely and professionally.</p>
-<h2>Requirements</h2>
-<ul>
-<li>Minimum 2 years of sales or marketing experience in the property management industry</li>
-<li>Active Georgia Real Estate License (required, not in progress)</li>
-<li>Current Board of Realtor/MLS membership and continuing education compliance</li>
-<li>Valid driver's license and reliable transportation for field travel across Atlanta</li>
-<li>Proficiency with Microsoft Office (Outlook, Excel, Word) and prospect/resident management systems</li>
-<li>Strong organizational and time-management skills with the ability to meet deadlines independently</li>
-<li>Excellent written and verbal communication skills across phone, email, and in-person interactions</li>
-<li>Monday through Friday, 9:00 am to 6:00 pm; occasional evening and weekend overtime required</li>
-</ul>
-<h2>Pay and Benefits</h2>
-<p>Evergreen Residential notes that compensation estimates posted on third-party sites may be misleading and asks candidates to rely only on information provided directly by the company. Specific compensation details were not included in this posting. Benefits information was not specified in the original posting.</p>]]></description>
-    <url><![CDATA[https://evergreenresi.com/careers/openings/?gh_jid=4763079005]]></url>
-    <date>2026-12-11</date>
-    <expiration_date>2027-02-11</expiration_date>
-    <remotetype>onsite</remotetype>
-    <companyurl><![CDATA[https://boards.greenhouse.io/evergreenresidentialemployeeservicescorp]]></companyurl>
-    <companylogo><![CDATA[https://graysontu.github.io/pmj-pipeline/logos/evergreen-residential.png]]></companylogo>
   </job>
   <job>
     <referencenumber><![CDATA[greenhouse_6288893004]]></referencenumber>
@@ -15841,42 +15802,5 @@
     <remotetype>onsite</remotetype>
     <companyurl><![CDATA[https://apply.workable.com/peak-made]]></companyurl>
     <companylogo><![CDATA[https://graysontu.github.io/pmj-pipeline/logos/peakmade-real-estate.png]]></companylogo>
-  </job>
-  <job>
-    <referencenumber><![CDATA[greenhouse_6233756004]]></referencenumber>
-    <title><![CDATA[Entry Level Maintenance Technician]]></title>
-    <company><![CDATA[Bigos Management]]></company>
-    <city><![CDATA[Burnsville]]></city>
-    <state><![CDATA[MN]]></state>
-    <country>US</country>
-    <jobtype>fulltime</jobtype>
-    <category><![CDATA[Maintenance Technician Jobs]]></category>
-    <description><![CDATA[<p>Maintenance is one of the most skill-dense entry points in property management, and this role at Bigos Management's Willow Pond community in Burnsville builds a broad technical foundation fast. You're working across grounds, common areas, and apartment units, which means your hands are on almost every system a residential property runs on. That kind of cross-training compounds quickly.</p>
-<h2>What This Role Actually Builds</h2>
-<p>The core of this position is supporting daily operations at a 312-unit garden-style community, with a partial split to a second site. You'll work directly alongside experienced maintenance staff on make-readies, which means learning how to turn units efficiently from move-out to rent-ready condition. That process, furniture removal, paint touch-up, cleaning, and punch list repairs, is one of the most teachable and transferable skills in residential maintenance. Technicians who get fast and thorough at turns become indispensable quickly.</p>
-<p>Beyond make-readies, the daily scope includes:</p>
-<ul>
-<li>Grounds upkeep: trash removal, sweeping walks, watering, and winter ice control</li>
-<li>Work order completion in apartments and common areas covering minor plumbing, electrical, HVAC, light carpentry, and painting</li>
-<li>Regular property walks to catch maintenance and cleanliness issues before residents report them</li>
-<li>Tool and supply inventory alongside the onsite team</li>
-</ul>
-<p>The schedule runs Monday through Friday, 8:00 am to 4:30 pm, with Monday and Thursday at Willow Pond and the other three days split between Hidden Valley in the morning and Willow Pond in the afternoon. Reliable transportation is required for that split.</p>
-<h2>Skills That Transfer</h2>
-<p>Entry-level maintenance roles at multi-family properties tend to sort candidates into two groups pretty quickly: those who treat every work order as a task to close, and those who treat it as a chance to understand a system. The second group ends up as lead technicians, service managers, and eventually maintenance supervisors. At a company the size of Bigos, with a portfolio that has earned Star Tribune Top Workplace recognition eleven times, there's room to grow into those positions. Getting your Certified Pool Operators license within six months of hire, which this role recommends, is one concrete early step in that direction.</p>
-<p>The minor plumbing and HVAC exposure you get at this level is the same exposure that, over time, leads to EPA 608 certification and the ability to take on more complex systems. The time management and self-direction skills you build handling multiple open work orders daily translate directly into managing a maintenance team later. None of that is theoretical here. It's just what happens when someone pays attention.</p>
-<h2>What Bigos Offers for This Position</h2>
-<p>Pay for this role runs $18.00 to $22.00 per hour depending on experience, with monthly renewal bonuses available. Benefits start the first of the month after hire and include medical with HSA employer contribution, 401(k) with employer match, ten paid holidays with no waiting period, PTO with rollover, company-paid life insurance and disability coverage, educational assistance, and a rent discount. A Lifetime Fitness membership discount is also included.</p>
-<p>Zero to two years of residential maintenance or assistant-level experience meets the baseline here. If you bring solid mechanical instincts, a professional attitude with residents and vendors, and the physical readiness for a hands-on outdoor and indoor schedule through Minnesota winters, this is a strong place to start building a career in property maintenance.</p>]]></description>
-    <url><![CDATA[https://www.tbigos.com/careers-list.aspx?gh_jid=6233756004]]></url>
-    <date>2026-10-26</date>
-    <expiration_date>2026-12-25</expiration_date>
-    <remotetype>onsite</remotetype>
-    <companyurl><![CDATA[https://boards.greenhouse.io/bigosmanagement]]></companyurl>
-    <companylogo><![CDATA[https://graysontu.github.io/pmj-pipeline/logos/bigos-management.png]]></companylogo>
-    <salary_min>18</salary_min>
-    <salary_max>22</salary_max>
-    <salary_currency>USD</salary_currency>
-    <salary_schedule>hourly</salary_schedule>
   </job>
 </source>
