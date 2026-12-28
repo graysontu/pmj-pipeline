@@ -34,5 +34,20 @@
         "pay at or below the LinkedIn floor": 2
       }
     }
+  },
+  {
+    "date": "2026-12-28",
+    "mode": "live",
+    "noted_at": "2026-12-28T13:01:25.967851+00:00",
+    "details": {
+      "considered": 361,
+      "qualified": 0,
+      "skipped": {
+        "posted more than 4 days ago on the site": 351,
+        "not live on the site": 8,
+        "no city and state": 1,
+        "maintenance role": 1
+      }
+    }
   }
 ]
