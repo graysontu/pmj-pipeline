@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Leasing Consultant at Bozzuto
+
+Scheduled Wed Dec 30, 2026 at 10:00 AM EST · Providence, RI · $52K–$54K/yr · [job page](https://propertymanagementjobs.us/jobs/leasing-consultant-9445a3dc)  
+Buffer: Scheduled on property-management-jobs-us · colours: cream · opening line: claude  
+Why this job: 2 of 364 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 341, maintenance role 8, not live on the site 6, no salary 5, pay at or below the LinkedIn floor 1, no recognisable job title 1.
+
+<img src="images/2026-12-30-greenhouse_5520427008.png" width="420" alt="Leasing Consultant card">
+
+```text
+A leasing role at an apartment community where tours, follow-up and original Facebook and Instagram content all sit with you, on a schedule of three weekends a month with two weekday days off in exchange.
+
+📍 Providence, RI
+💰 $52K–$54K/yr
+🏢 Bozzuto
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/leasing-consultant-9445a3dc?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #LeasingJobs #NowHiring #ProvidenceJobs
+```
+
+---
+
 ### LIHTC Community Manager at Cirrus Asset Management
 
 Scheduled Fri Dec 25, 2026 at 10:00 AM EST · Yakima, WA · $36/hr · [job page](https://propertymanagementjobs.us/jobs/lihtc-community-manager-40029-36dde803)  
