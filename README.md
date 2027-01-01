@@ -6,6 +6,28 @@ Newest first.
 
 ---
 
+### Compliance Director at Avanath
+
+Scheduled Fri Jan 1, 2027 at 10:00 AM EST · Irvine, CA · $97K–$100K/yr · [job page](https://propertymanagementjobs.us/jobs/compliance-director-bff86be9)  
+Buffer: Scheduled on property-management-jobs-us · colours: teal · opening line: claude  
+Why this job: 4 of 376 jobs in the feed qualified. Skipped: posted more than 4 days ago on the site 329, maintenance role 16, no salary 14, not live on the site 5, pay at or below the LinkedIn floor 4, already posted 1, no recognisable job title 1, title too long 1, company posted recently 1.
+
+<img src="images/2027-01-01-greenhouse_5341087007.png" width="420" alt="Compliance Director card">
+
+```text
+If you run LIHTC and Section 8 compliance in your sleep, this director role oversees a team of specialists, handles monthly HUD vouchering through Yardi, and prepares MORs and Special Claims across the full portfolio.
+
+📍 Irvine, CA
+💰 $97K–$100K/yr
+🏢 Avanath
+
+See the full job and apply 👉 https://propertymanagementjobs.us/jobs/compliance-director-bff86be9?utm_source=linkedin&utm_medium=social&utm_campaign=job_post
+
+#PropertyManagement #RealEstateJobs #NowHiring #IrvineJobs
+```
+
+---
+
 ### Leasing Consultant at Bozzuto
 
 Scheduled Wed Dec 30, 2026 at 10:00 AM EST · Providence, RI · $52K–$54K/yr · [job page](https://propertymanagementjobs.us/jobs/leasing-consultant-9445a3dc)  
